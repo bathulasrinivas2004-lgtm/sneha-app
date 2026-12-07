@@ -1,0 +1,6 @@
+{
+  "name": "Sneha",
+  "description": "Meet people. Build connections. Create your own world. An immersive multilingual AI social world.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
